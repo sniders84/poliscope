@@ -11,7 +11,7 @@
     "office": "Senator",
     "photo": "https://www.congress.gov/img/member/c000127_200.jpg",
     "sponsoredBills": 102,
-    "cosponsoredBills": 300,
+    "cosponsoredBills": 301,
     "becameLawBills": 0,
     "becameLawCosponsoredBills": 1,
     "committees": [
@@ -115,8 +115,8 @@
     "totalVotes": 0,
     "participationPct": 0,
     "missedVotePct": 0,
-    "powerScore": 332.4,
-    "lastUpdated": "2026-12-14T14:41:14.330Z",
+    "powerScore": 333,
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -130,9 +130,9 @@
         "contribution": 122.39999999999999
       },
       "billsCosponsored": {
-        "raw": 300,
+        "raw": 301,
         "weight": 0.6,
-        "contribution": 180
+        "contribution": 180.6
       },
       "billsEnacted": {
         "raw": 0,
@@ -177,7 +177,7 @@
         "weight": -10,
         "contribution": 0
       },
-      "totalPowerScore": 332.4
+      "totalPowerScore": 333
     }
   },
   {
@@ -332,7 +332,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 710.2,
-    "lastUpdated": "2026-12-14T14:41:14.330Z",
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -520,7 +520,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 451.6,
-    "lastUpdated": "2026-12-14T14:41:14.330Z",
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -729,7 +729,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 560.2,
-    "lastUpdated": "2026-12-14T14:41:14.330Z",
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -910,7 +910,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 273.6,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -1133,7 +1133,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 315.6,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -1335,7 +1335,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 320.6,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -1544,7 +1544,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 534.2,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -1718,7 +1718,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 700.2,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -1927,7 +1927,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 227.8,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -2115,7 +2115,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 118.6,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -2191,7 +2191,7 @@
     "office": "Senator",
     "photo": "https://www.congress.gov/img/member/m001176_200.jpg",
     "sponsoredBills": 368,
-    "cosponsoredBills": 818,
+    "cosponsoredBills": 819,
     "becameLawBills": 0,
     "becameLawCosponsoredBills": 2,
     "committees": [
@@ -2330,8 +2330,8 @@
     "totalVotes": 0,
     "participationPct": 0,
     "missedVotePct": 0,
-    "powerScore": 975.4,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "powerScore": 976,
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -2345,9 +2345,9 @@
         "contribution": 441.59999999999997
       },
       "billsCosponsored": {
-        "raw": 818,
+        "raw": 819,
         "weight": 0.6,
-        "contribution": 490.79999999999995
+        "contribution": 491.4
       },
       "billsEnacted": {
         "raw": 0,
@@ -2392,7 +2392,7 @@
         "weight": -10,
         "contribution": 0
       },
-      "totalPowerScore": 975.4
+      "totalPowerScore": 976
     }
   },
   {
@@ -2561,7 +2561,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 502.8,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -2763,7 +2763,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 392.6,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -3007,7 +3007,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 853.4,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -3174,7 +3174,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 470,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -3348,7 +3348,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 487.6,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -3571,7 +3571,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 660,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -3647,7 +3647,7 @@
     "office": "Senator",
     "photo": "https://www.congress.gov/img/member/b001230_200.jpg",
     "sponsoredBills": 127,
-    "cosponsoredBills": 499,
+    "cosponsoredBills": 500,
     "becameLawBills": 0,
     "becameLawCosponsoredBills": 0,
     "committees": [
@@ -3765,8 +3765,8 @@
     "totalVotes": 0,
     "participationPct": 0,
     "missedVotePct": 0,
-    "powerScore": 474.8,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "powerScore": 475.4,
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -3780,9 +3780,9 @@
         "contribution": 152.4
       },
       "billsCosponsored": {
-        "raw": 499,
+        "raw": 500,
         "weight": 0.6,
-        "contribution": 299.4
+        "contribution": 300
       },
       "billsEnacted": {
         "raw": 0,
@@ -3827,7 +3827,7 @@
         "weight": -10,
         "contribution": 0
       },
-      "totalPowerScore": 474.8
+      "totalPowerScore": 475.4
     }
   },
   {
@@ -3841,7 +3841,7 @@
     "party": "Democrat",
     "office": "Senator",
     "photo": "https://www.congress.gov/img/member/b001267_200.jpg",
-    "sponsoredBills": 374,
+    "sponsoredBills": 375,
     "cosponsoredBills": 509,
     "becameLawBills": 0,
     "becameLawCosponsoredBills": 2,
@@ -3918,8 +3918,8 @@
     "totalVotes": 0,
     "participationPct": 0,
     "missedVotePct": 0,
-    "powerScore": 781.2,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "powerScore": 782.4,
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -3928,9 +3928,9 @@
     "misconductConsequences": [],
     "scoreBreakdown": {
       "billsSponsored": {
-        "raw": 374,
+        "raw": 375,
         "weight": 1.2,
-        "contribution": 448.8
+        "contribution": 450
       },
       "billsCosponsored": {
         "raw": 509,
@@ -3980,7 +3980,7 @@
         "weight": -10,
         "contribution": 0
       },
-      "totalPowerScore": 781.2
+      "totalPowerScore": 782.4
     }
   },
   {
@@ -4114,7 +4114,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 628.4,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -4302,7 +4302,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 926.4,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -4532,7 +4532,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 251,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -4748,7 +4748,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 330,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -4929,7 +4929,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 462,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -5110,7 +5110,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 314.4,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -5284,7 +5284,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 415.4,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -5360,7 +5360,7 @@
     "office": "Senator",
     "photo": "https://www.congress.gov/img/member/h001046_200.jpg",
     "sponsoredBills": 243,
-    "cosponsoredBills": 507,
+    "cosponsoredBills": 510,
     "becameLawBills": 0,
     "becameLawCosponsoredBills": 5,
     "committees": [
@@ -5464,8 +5464,8 @@
     "totalVotes": 0,
     "participationPct": 0,
     "missedVotePct": 0,
-    "powerScore": 629.8,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "powerScore": 631.6,
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -5479,9 +5479,9 @@
         "contribution": 291.59999999999997
       },
       "billsCosponsored": {
-        "raw": 507,
+        "raw": 510,
         "weight": 0.6,
-        "contribution": 304.2
+        "contribution": 306
       },
       "billsEnacted": {
         "raw": 0,
@@ -5526,7 +5526,7 @@
         "weight": -10,
         "contribution": 0
       },
-      "totalPowerScore": 629.8
+      "totalPowerScore": 631.6
     }
   },
   {
@@ -5660,7 +5660,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 677.6,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -5855,7 +5855,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 225.2,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -6008,7 +6008,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 119.2,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -6161,7 +6161,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 402.8,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -6356,7 +6356,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 494,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -6432,7 +6432,7 @@
     "office": "Senator",
     "photo": "https://www.congress.gov/img/member/l000570_200.jpg",
     "sponsoredBills": 243,
-    "cosponsoredBills": 607,
+    "cosponsoredBills": 608,
     "becameLawBills": 0,
     "becameLawCosponsoredBills": 3,
     "committees": [
@@ -6552,8 +6552,8 @@
     "totalVotes": 0,
     "participationPct": 0,
     "missedVotePct": 0,
-    "powerScore": 677.8,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "powerScore": 678.4,
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -6590,9 +6590,9 @@
         "contribution": 291.59999999999997
       },
       "billsCosponsored": {
-        "raw": 607,
+        "raw": 608,
         "weight": 0.6,
-        "contribution": 364.2
+        "contribution": 364.8
       },
       "billsEnacted": {
         "raw": 0,
@@ -6637,7 +6637,7 @@
         "weight": -10,
         "contribution": -10
       },
-      "totalPowerScore": 677.8
+      "totalPowerScore": 678.4
     }
   },
   {
@@ -6750,7 +6750,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 667.2,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -6825,7 +6825,7 @@
     "party": "Republican",
     "office": "Senator",
     "photo": "https://www.congress.gov/img/member/m000934_200.jpg",
-    "sponsoredBills": 121,
+    "sponsoredBills": 122,
     "cosponsoredBills": 240,
     "becameLawBills": 2,
     "becameLawCosponsoredBills": 3,
@@ -6958,8 +6958,8 @@
     "totalVotes": 0,
     "participationPct": 0,
     "missedVotePct": 0,
-    "powerScore": 336.2,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "powerScore": 337.4,
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -6968,9 +6968,9 @@
     "misconductConsequences": [],
     "scoreBreakdown": {
       "billsSponsored": {
-        "raw": 121,
+        "raw": 122,
         "weight": 1.2,
-        "contribution": 145.2
+        "contribution": 146.4
       },
       "billsCosponsored": {
         "raw": 240,
@@ -7020,7 +7020,7 @@
         "weight": -10,
         "contribution": 0
       },
-      "totalPowerScore": 336.2
+      "totalPowerScore": 337.4
     }
   },
   {
@@ -7034,7 +7034,7 @@
     "party": "Republican",
     "office": "Senator",
     "photo": "https://img.legistorm.com/people/386/52386.jpg?rand=11339",
-    "sponsoredBills": 126,
+    "sponsoredBills": 127,
     "cosponsoredBills": 288,
     "becameLawBills": 0,
     "becameLawCosponsoredBills": 6,
@@ -7146,8 +7146,8 @@
     "totalVotes": 0,
     "participationPct": 0,
     "missedVotePct": 0,
-    "powerScore": 366,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "powerScore": 367.2,
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -7156,9 +7156,9 @@
     "misconductConsequences": [],
     "scoreBreakdown": {
       "billsSponsored": {
-        "raw": 126,
+        "raw": 127,
         "weight": 1.2,
-        "contribution": 151.2
+        "contribution": 152.4
       },
       "billsCosponsored": {
         "raw": 288,
@@ -7208,7 +7208,7 @@
         "weight": -10,
         "contribution": 0
       },
-      "totalPowerScore": 366
+      "totalPowerScore": 367.2
     }
   },
   {
@@ -7328,7 +7328,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 405,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -7544,7 +7544,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 389.4,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -7619,7 +7619,7 @@
     "party": "Republican",
     "office": "Senator",
     "photo": "https://www.congress.gov/img/member/p000603_200.jpg",
-    "sponsoredBills": 109,
+    "sponsoredBills": 110,
     "cosponsoredBills": 85,
     "becameLawBills": 0,
     "becameLawCosponsoredBills": 1,
@@ -7724,8 +7724,8 @@
     "totalVotes": 0,
     "participationPct": 0,
     "missedVotePct": 0,
-    "powerScore": 208.8,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "powerScore": 210,
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -7734,9 +7734,9 @@
     "misconductConsequences": [],
     "scoreBreakdown": {
       "billsSponsored": {
-        "raw": 109,
+        "raw": 110,
         "weight": 1.2,
-        "contribution": 130.79999999999998
+        "contribution": 132
       },
       "billsCosponsored": {
         "raw": 85,
@@ -7786,7 +7786,7 @@
         "weight": -10,
         "contribution": 0
       },
-      "totalPowerScore": 208.8
+      "totalPowerScore": 210
     }
   },
   {
@@ -7801,7 +7801,7 @@
     "office": "Senator",
     "photo": "https://www.congress.gov/img/member/p000595_200.jpg",
     "sponsoredBills": 232,
-    "cosponsoredBills": 372,
+    "cosponsoredBills": 373,
     "becameLawBills": 1,
     "becameLawCosponsoredBills": 4,
     "committees": [
@@ -7947,8 +7947,8 @@
     "totalVotes": 0,
     "participationPct": 0,
     "missedVotePct": 0,
-    "powerScore": 546.6,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "powerScore": 547.2,
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -7962,9 +7962,9 @@
         "contribution": 278.4
       },
       "billsCosponsored": {
-        "raw": 372,
+        "raw": 373,
         "weight": 0.6,
-        "contribution": 223.2
+        "contribution": 223.79999999999998
       },
       "billsEnacted": {
         "raw": 1,
@@ -8009,7 +8009,7 @@
         "weight": -10,
         "contribution": 0
       },
-      "totalPowerScore": 546.6
+      "totalPowerScore": 547.2
     }
   },
   {
@@ -8024,7 +8024,7 @@
     "office": "Senator",
     "photo": "https://www.congress.gov/img/member/677d870dfdb6cf36bbb649b3_200.jpg",
     "sponsoredBills": 283,
-    "cosponsoredBills": 755,
+    "cosponsoredBills": 756,
     "becameLawBills": 0,
     "becameLawCosponsoredBills": 5,
     "committees": [
@@ -8130,8 +8130,8 @@
     "totalVotes": 0,
     "participationPct": 0,
     "missedVotePct": 0,
-    "powerScore": 816.6,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "powerScore": 817.2,
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -8157,9 +8157,9 @@
         "contribution": 339.59999999999997
       },
       "billsCosponsored": {
-        "raw": 755,
+        "raw": 756,
         "weight": 0.6,
-        "contribution": 453
+        "contribution": 453.59999999999997
       },
       "billsEnacted": {
         "raw": 0,
@@ -8204,7 +8204,7 @@
         "weight": -10,
         "contribution": -10
       },
-      "totalPowerScore": 816.6
+      "totalPowerScore": 817.2
     }
   },
   {
@@ -8219,7 +8219,7 @@
     "office": "Senator",
     "photo": "https://www.congress.gov/img/member/s000148_200.jpg",
     "sponsoredBills": 75,
-    "cosponsoredBills": 286,
+    "cosponsoredBills": 287,
     "becameLawBills": 0,
     "becameLawCosponsoredBills": 1,
     "committees": [
@@ -8246,8 +8246,8 @@
     "totalVotes": 0,
     "participationPct": 0,
     "missedVotePct": 0,
-    "powerScore": 268.6,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "powerScore": 269.2,
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -8261,9 +8261,9 @@
         "contribution": 90
       },
       "billsCosponsored": {
-        "raw": 286,
+        "raw": 287,
         "weight": 0.6,
-        "contribution": 171.6
+        "contribution": 172.2
       },
       "billsEnacted": {
         "raw": 0,
@@ -8308,7 +8308,7 @@
         "weight": -10,
         "contribution": 0
       },
-      "totalPowerScore": 268.6
+      "totalPowerScore": 269.2
     }
   },
   {
@@ -8442,7 +8442,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 282.6,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -8517,7 +8517,7 @@
     "party": "Republican",
     "office": "Senator",
     "photo": "https://www.congress.gov/img/member/t000250_200.jpg",
-    "sponsoredBills": 162,
+    "sponsoredBills": 163,
     "cosponsoredBills": 71,
     "becameLawBills": 1,
     "becameLawCosponsoredBills": 2,
@@ -8629,8 +8629,8 @@
     "totalVotes": 0,
     "participationPct": 0,
     "missedVotePct": 0,
-    "powerScore": 277,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "powerScore": 278.2,
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -8639,9 +8639,9 @@
     "misconductConsequences": [],
     "scoreBreakdown": {
       "billsSponsored": {
-        "raw": 162,
+        "raw": 163,
         "weight": 1.2,
-        "contribution": 194.4
+        "contribution": 195.6
       },
       "billsCosponsored": {
         "raw": 71,
@@ -8691,7 +8691,7 @@
         "weight": -10,
         "contribution": 0
       },
-      "totalPowerScore": 277
+      "totalPowerScore": 278.2
     }
   },
   {
@@ -8825,7 +8825,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 759.6,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -8901,7 +8901,7 @@
     "office": "Senator",
     "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Peter_Welch_official_Senate_photo.jpg",
     "sponsoredBills": 353,
-    "cosponsoredBills": 750,
+    "cosponsoredBills": 751,
     "becameLawBills": 0,
     "becameLawCosponsoredBills": 3,
     "committees": [
@@ -9005,8 +9005,8 @@
     "totalVotes": 0,
     "participationPct": 0,
     "missedVotePct": 0,
-    "powerScore": 903.6,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "powerScore": 904.2,
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -9020,9 +9020,9 @@
         "contribution": 423.59999999999997
       },
       "billsCosponsored": {
-        "raw": 750,
+        "raw": 751,
         "weight": 0.6,
-        "contribution": 450
+        "contribution": 450.59999999999997
       },
       "billsEnacted": {
         "raw": 0,
@@ -9067,7 +9067,7 @@
         "weight": -10,
         "contribution": 0
       },
-      "totalPowerScore": 903.6
+      "totalPowerScore": 904.2
     }
   },
   {
@@ -9194,7 +9194,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 802.2,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -9269,8 +9269,8 @@
     "party": "Republican",
     "office": "Senator",
     "photo": "https://www.congress.gov/img/member/y000064_200.jpg",
-    "sponsoredBills": 86,
-    "cosponsoredBills": 282,
+    "sponsoredBills": 87,
+    "cosponsoredBills": 283,
     "becameLawBills": 0,
     "becameLawCosponsoredBills": 3,
     "committees": [
@@ -9360,8 +9360,8 @@
     "totalVotes": 0,
     "participationPct": 0,
     "missedVotePct": 0,
-    "powerScore": 300.4,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "powerScore": 302.2,
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -9370,14 +9370,14 @@
     "misconductConsequences": [],
     "scoreBreakdown": {
       "billsSponsored": {
-        "raw": 86,
+        "raw": 87,
         "weight": 1.2,
-        "contribution": 103.2
+        "contribution": 104.39999999999999
       },
       "billsCosponsored": {
-        "raw": 282,
+        "raw": 283,
         "weight": 0.6,
-        "contribution": 169.2
+        "contribution": 169.79999999999998
       },
       "billsEnacted": {
         "raw": 0,
@@ -9422,7 +9422,7 @@
         "weight": -10,
         "contribution": 0
       },
-      "totalPowerScore": 300.4
+      "totalPowerScore": 302.2
     }
   },
   {
@@ -9437,7 +9437,7 @@
     "office": "Senator",
     "photo": "https://www.congress.gov/img/member/s001194_200.jpg",
     "sponsoredBills": 163,
-    "cosponsoredBills": 432,
+    "cosponsoredBills": 433,
     "becameLawBills": 0,
     "becameLawCosponsoredBills": 2,
     "committees": [
@@ -9576,8 +9576,8 @@
     "totalVotes": 0,
     "participationPct": 0,
     "missedVotePct": 0,
-    "powerScore": 490.8,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "powerScore": 491.4,
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -9591,9 +9591,9 @@
         "contribution": 195.6
       },
       "billsCosponsored": {
-        "raw": 432,
+        "raw": 433,
         "weight": 0.6,
-        "contribution": 259.2
+        "contribution": 259.8
       },
       "billsEnacted": {
         "raw": 0,
@@ -9638,7 +9638,7 @@
         "weight": -10,
         "contribution": 0
       },
-      "totalPowerScore": 490.8
+      "totalPowerScore": 491.4
     }
   },
   {
@@ -9737,7 +9737,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 310.8,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -9918,7 +9918,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 625.2,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -10120,7 +10120,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 726.6,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -10280,7 +10280,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 523.6,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.300Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -10356,7 +10356,7 @@
     "office": "Senator",
     "photo": "https://www.congress.gov/img/member/d000618_200.jpg",
     "sponsoredBills": 105,
-    "cosponsoredBills": 378,
+    "cosponsoredBills": 379,
     "becameLawBills": 2,
     "becameLawCosponsoredBills": 7,
     "committees": [
@@ -10460,8 +10460,8 @@
     "totalVotes": 0,
     "participationPct": 0,
     "missedVotePct": 0,
-    "powerScore": 406.8,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "powerScore": 407.4,
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -10475,9 +10475,9 @@
         "contribution": 126
       },
       "billsCosponsored": {
-        "raw": 378,
+        "raw": 379,
         "weight": 0.6,
-        "contribution": 226.79999999999998
+        "contribution": 227.4
       },
       "billsEnacted": {
         "raw": 2,
@@ -10522,7 +10522,7 @@
         "weight": -10,
         "contribution": 0
       },
-      "totalPowerScore": 406.8
+      "totalPowerScore": 407.4
     }
   },
   {
@@ -10649,7 +10649,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 329.6,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -10893,7 +10893,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 245.8,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -11090,7 +11090,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 157.4,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -11334,7 +11334,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 544.2,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -11508,7 +11508,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 763.2,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -11696,7 +11696,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 1000.4,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -11863,7 +11863,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 507.8,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -12044,7 +12044,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 383.4,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -12218,7 +12218,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 352.4,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -12413,7 +12413,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 417.2,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -12629,7 +12629,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 329.6,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -12838,7 +12838,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 398.6,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -13012,7 +13012,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 429,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -13193,7 +13193,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 644.6,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -13269,7 +13269,7 @@
     "office": "Senator",
     "photo": "https://www.congress.gov/img/member/b001303_200.jpg",
     "sponsoredBills": 127,
-    "cosponsoredBills": 405,
+    "cosponsoredBills": 406,
     "becameLawBills": 0,
     "becameLawCosponsoredBills": 1,
     "committees": [
@@ -13394,8 +13394,8 @@
     "totalVotes": 0,
     "participationPct": 0,
     "missedVotePct": 0,
-    "powerScore": 420.4,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "powerScore": 421,
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -13409,9 +13409,9 @@
         "contribution": 152.4
       },
       "billsCosponsored": {
-        "raw": 405,
+        "raw": 406,
         "weight": 0.6,
-        "contribution": 243
+        "contribution": 243.6
       },
       "billsEnacted": {
         "raw": 0,
@@ -13456,7 +13456,7 @@
         "weight": -10,
         "contribution": 0
       },
-      "totalPowerScore": 420.4
+      "totalPowerScore": 421
     }
   },
   {
@@ -13470,7 +13470,7 @@
     "party": "Republican",
     "office": "Senator",
     "photo": "https://www.congress.gov/img/member/677d83cbfdb6cf36bbb64998_200.jpg",
-    "sponsoredBills": 123,
+    "sponsoredBills": 124,
     "cosponsoredBills": 287,
     "becameLawBills": 0,
     "becameLawCosponsoredBills": 5,
@@ -13575,8 +13575,8 @@
     "totalVotes": 0,
     "participationPct": 0,
     "missedVotePct": 0,
-    "powerScore": 347.8,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "powerScore": 349,
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -13585,9 +13585,9 @@
     "misconductConsequences": [],
     "scoreBreakdown": {
       "billsSponsored": {
-        "raw": 123,
+        "raw": 124,
         "weight": 1.2,
-        "contribution": 147.6
+        "contribution": 148.79999999999998
       },
       "billsCosponsored": {
         "raw": 287,
@@ -13637,7 +13637,7 @@
         "weight": -10,
         "contribution": 0
       },
-      "totalPowerScore": 347.8
+      "totalPowerScore": 349
     }
   },
   {
@@ -13743,7 +13743,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 369,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -13917,7 +13917,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 405,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -13993,7 +13993,7 @@
     "office": "Senator",
     "photo": "https://www.congress.gov/img/member/r000608_200.jpg",
     "sponsoredBills": 274,
-    "cosponsoredBills": 553,
+    "cosponsoredBills": 555,
     "becameLawBills": 0,
     "becameLawCosponsoredBills": 4,
     "committees": [
@@ -14097,8 +14097,8 @@
     "totalVotes": 0,
     "participationPct": 0,
     "missedVotePct": 0,
-    "powerScore": 693.6,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "powerScore": 694.8,
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -14112,9 +14112,9 @@
         "contribution": 328.8
       },
       "billsCosponsored": {
-        "raw": 553,
+        "raw": 555,
         "weight": 0.6,
-        "contribution": 331.8
+        "contribution": 333
       },
       "billsEnacted": {
         "raw": 0,
@@ -14159,7 +14159,7 @@
         "weight": -10,
         "contribution": 0
       },
-      "totalPowerScore": 693.6
+      "totalPowerScore": 694.8
     }
   },
   {
@@ -14279,7 +14279,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 304.6,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -14467,7 +14467,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 448,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -14669,7 +14669,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 307,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -14745,7 +14745,7 @@
     "office": "Senator",
     "photo": "https://www.congress.gov/img/member/s001208_200.jpg",
     "sponsoredBills": 71,
-    "cosponsoredBills": 331,
+    "cosponsoredBills": 332,
     "becameLawBills": 0,
     "becameLawCosponsoredBills": 4,
     "committees": [
@@ -14835,8 +14835,8 @@
     "totalVotes": 0,
     "participationPct": 0,
     "missedVotePct": 0,
-    "powerScore": 312.8,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "powerScore": 313.4,
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -14850,9 +14850,9 @@
         "contribution": 85.2
       },
       "billsCosponsored": {
-        "raw": 331,
+        "raw": 332,
         "weight": 0.6,
-        "contribution": 198.6
+        "contribution": 199.2
       },
       "billsEnacted": {
         "raw": 0,
@@ -14897,7 +14897,7 @@
         "weight": -10,
         "contribution": 0
       },
-      "totalPowerScore": 312.8
+      "totalPowerScore": 313.4
     }
   },
   {
@@ -14912,7 +14912,7 @@
     "office": "Senator",
     "photo": "https://www.congress.gov/img/member/677d84cbfdb6cf36bbb649a1_200.jpg",
     "sponsoredBills": 154,
-    "cosponsoredBills": 566,
+    "cosponsoredBills": 567,
     "becameLawBills": 0,
     "becameLawCosponsoredBills": 2,
     "committees": [
@@ -15030,8 +15030,8 @@
     "totalVotes": 0,
     "participationPct": 0,
     "missedVotePct": 0,
-    "powerScore": 551.4,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "powerScore": 552,
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -15045,9 +15045,9 @@
         "contribution": 184.79999999999998
       },
       "billsCosponsored": {
-        "raw": 566,
+        "raw": 567,
         "weight": 0.6,
-        "contribution": 339.59999999999997
+        "contribution": 340.2
       },
       "billsEnacted": {
         "raw": 0,
@@ -15092,7 +15092,7 @@
         "weight": -10,
         "contribution": 0
       },
-      "totalPowerScore": 551.4
+      "totalPowerScore": 552
     }
   },
   {
@@ -15212,7 +15212,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 560,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -15287,7 +15287,7 @@
     "party": "Republican",
     "office": "Senator",
     "photo": "https://www.congress.gov/img/member/h001089_200.jpg",
-    "sponsoredBills": 99,
+    "sponsoredBills": 100,
     "cosponsoredBills": 188,
     "becameLawBills": 0,
     "becameLawCosponsoredBills": 4,
@@ -15385,8 +15385,8 @@
     "totalVotes": 0,
     "participationPct": 0,
     "missedVotePct": 0,
-    "powerScore": 263.6,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "powerScore": 264.8,
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -15395,9 +15395,9 @@
     "misconductConsequences": [],
     "scoreBreakdown": {
       "billsSponsored": {
-        "raw": 99,
+        "raw": 100,
         "weight": 1.2,
-        "contribution": 118.8
+        "contribution": 120
       },
       "billsCosponsored": {
         "raw": 188,
@@ -15447,7 +15447,7 @@
         "weight": -10,
         "contribution": 0
       },
-      "totalPowerScore": 263.6
+      "totalPowerScore": 264.8
     }
   },
   {
@@ -15553,7 +15553,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 552.8,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -15727,7 +15727,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 360.8,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -15910,7 +15910,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 285.8,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -16102,7 +16102,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 569.8,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -16311,7 +16311,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 238.4,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -16387,7 +16387,7 @@
     "office": "Senator",
     "photo": "https://www.congress.gov/img/member/p000145_200.jpg",
     "sponsoredBills": 349,
-    "cosponsoredBills": 845,
+    "cosponsoredBills": 847,
     "becameLawBills": 0,
     "becameLawCosponsoredBills": 5,
     "committees": [
@@ -16519,8 +16519,8 @@
     "totalVotes": 0,
     "participationPct": 0,
     "missedVotePct": 0,
-    "powerScore": 969.8,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "powerScore": 971,
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -16534,9 +16534,9 @@
         "contribution": 418.8
       },
       "billsCosponsored": {
-        "raw": 845,
+        "raw": 847,
         "weight": 0.6,
-        "contribution": 507
+        "contribution": 508.2
       },
       "billsEnacted": {
         "raw": 0,
@@ -16581,7 +16581,7 @@
         "weight": -10,
         "contribution": 0
       },
-      "totalPowerScore": 969.8
+      "totalPowerScore": 971
     }
   },
   {
@@ -16666,7 +16666,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 236.2,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -16847,7 +16847,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 494.4,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -16923,7 +16923,7 @@
     "office": "Senator",
     "photo": "https://www.congress.gov/img/member/b001319_200.jpg",
     "sponsoredBills": 48,
-    "cosponsoredBills": 374,
+    "cosponsoredBills": 375,
     "becameLawBills": 2,
     "becameLawCosponsoredBills": 4,
     "committees": [
@@ -17062,8 +17062,8 @@
     "totalVotes": 0,
     "participationPct": 0,
     "missedVotePct": 0,
-    "powerScore": 330,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "powerScore": 330.6,
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -17077,9 +17077,9 @@
         "contribution": 57.599999999999994
       },
       "billsCosponsored": {
-        "raw": 374,
+        "raw": 375,
         "weight": 0.6,
-        "contribution": 224.4
+        "contribution": 225
       },
       "billsEnacted": {
         "raw": 2,
@@ -17124,7 +17124,7 @@
         "weight": -10,
         "contribution": 0
       },
-      "totalPowerScore": 330
+      "totalPowerScore": 330.6
     }
   },
   {
@@ -17265,7 +17265,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 250,
-    "lastUpdated": "2026-12-14T14:41:14.331Z",
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -17425,7 +17425,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 347.2,
-    "lastUpdated": "2026-12-14T14:41:14.332Z",
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -17606,7 +17606,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 405.8,
-    "lastUpdated": "2026-12-14T14:41:14.332Z",
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -17682,7 +17682,7 @@
     "office": "Senator",
     "photo": "https://www.congress.gov/img/member/67acdbbf044eb506e25958f2_200.jpg",
     "sponsoredBills": 106,
-    "cosponsoredBills": 553,
+    "cosponsoredBills": 554,
     "becameLawBills": 0,
     "becameLawCosponsoredBills": 0,
     "committees": [
@@ -17772,8 +17772,8 @@
     "totalVotes": 0,
     "participationPct": 0,
     "missedVotePct": 0,
-    "powerScore": 473,
-    "lastUpdated": "2026-12-14T14:41:14.332Z",
+    "powerScore": 473.6,
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -17787,9 +17787,9 @@
         "contribution": 127.19999999999999
       },
       "billsCosponsored": {
-        "raw": 553,
+        "raw": 554,
         "weight": 0.6,
-        "contribution": 331.8
+        "contribution": 332.4
       },
       "billsEnacted": {
         "raw": 0,
@@ -17834,7 +17834,7 @@
         "weight": -10,
         "contribution": 0
       },
-      "totalPowerScore": 473
+      "totalPowerScore": 473.6
     }
   },
   {
@@ -17849,7 +17849,7 @@
     "office": "Senator",
     "photo": "https://www.congress.gov/img/member/677d8231fdb6cf36bbb6498b_200.jpg",
     "sponsoredBills": 98,
-    "cosponsoredBills": 366,
+    "cosponsoredBills": 367,
     "becameLawBills": 1,
     "becameLawCosponsoredBills": 6,
     "committees": [
@@ -17925,8 +17925,8 @@
     "totalVotes": 0,
     "participationPct": 0,
     "missedVotePct": 0,
-    "powerScore": 370.2,
-    "lastUpdated": "2026-12-14T14:41:14.332Z",
+    "powerScore": 370.8,
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -17940,9 +17940,9 @@
         "contribution": 117.6
       },
       "billsCosponsored": {
-        "raw": 366,
+        "raw": 367,
         "weight": 0.6,
-        "contribution": 219.6
+        "contribution": 220.2
       },
       "billsEnacted": {
         "raw": 1,
@@ -17987,7 +17987,7 @@
         "weight": -10,
         "contribution": 0
       },
-      "totalPowerScore": 370.2
+      "totalPowerScore": 370.8
     }
   },
   {
@@ -18114,7 +18114,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 214.4,
-    "lastUpdated": "2026-12-14T14:41:14.332Z",
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -18295,7 +18295,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 383.6,
-    "lastUpdated": "2026-12-14T14:41:14.332Z",
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
@@ -18455,7 +18455,7 @@
     "participationPct": 0,
     "missedVotePct": 0,
     "powerScore": 245.4,
-    "lastUpdated": "2026-12-14T14:41:14.332Z",
+    "lastUpdated": "2026-12-15T22:49:08.301Z",
     "rawScore": 0,
     "score": 0,
     "scoreNormalized": 0,
